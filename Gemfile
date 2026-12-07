@@ -10,7 +10,7 @@
 
 source 'https://rubygems.org'
 
-ruby '~> 3.4.12'
+ruby '~> 3.4.13'
 
 gem 'amqp'
 gem 'daemon-kit'

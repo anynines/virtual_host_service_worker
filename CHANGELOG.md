@@ -1,3 +1,9 @@
+### 0.5.0 -  2026-12-07
+* Merge pull request #13 from anynines/feature/INT-6028-update-cve-and-ci-cd
+* Bump ruby version
+* Update gem to address CVE
+* Merge pull request #14 from anynines/feature/INT-6631_Address_CVEs
+
 ## 0.4.2
 
 ### Security updates
