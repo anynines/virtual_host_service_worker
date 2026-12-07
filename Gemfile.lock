@@ -50,7 +50,7 @@ GEM
     prism (2.1.0)
     psych (3.3.4)
     racc (1.8.1)
-    rack (3.2.8)
+    rack (3.2.9)
     rainbow (3.1.1)
     regexp_parser (2.13.1)
     rspec (3.13.2)
@@ -124,7 +124,7 @@ DEPENDENCIES
   safely
 
 RUBY VERSION
-   ruby 3.4.12p148
+   ruby 3.4.13p195
 
 BUNDLED WITH
    2.6.9
